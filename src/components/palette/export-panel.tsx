@@ -40,7 +40,7 @@ interface Props {
 }
 
 export function ExportPanel({ state, generated, tab }: Props) {
-  const [format, setFormat] = React.useState<ColorFormat>("hex");
+  const [format, setFormat] = React.useState<ColorFormat>("oklch");
   const [twVersion, setTwVersion] = React.useState<"v4" | "v3">("v4");
   const [prefix, setPrefix] = React.useState("");
   const [metadata, setMetadata] = React.useState(false);
